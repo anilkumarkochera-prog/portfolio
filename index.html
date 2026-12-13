@@ -9,13 +9,21 @@
 <meta property="og:description" content="Production ML for automotive pricing and inventory. Models, platform and products, end to end.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://anilkumarkochera-prog.github.io/portfolio/">
-<meta property="og:image" content="https://anilkumarkochera-prog.github.io/portfolio/anil.webp">
+<meta property="og:image" content="https://anilkumarkochera-prog.github.io/portfolio/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#9ee0f0">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="canonical" href="https://anilkumarkochera-prog.github.io/portfolio/">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"Anil Kumar Kochera","jobTitle":"Principal AI & ML Engineer","worksFor":{"@type":"Organization","name":"VINCUE"},"url":"https://anilkumarkochera-prog.github.io/portfolio/","email":"mailto:anilkumarkochera@gmail.com","sameAs":["https://www.linkedin.com/in/anil-kumar-kochera"],"alumniOf":"University of Missouri-Kansas City","address":{"@type":"PostalAddress","addressLocality":"Kansas City","addressRegion":"MO"}}
 </script>
 <style>
+  @font-face { font-family: "Bricolage Grotesque"; src: url("fonts/bricolage.woff2") format("woff2"); font-weight: 400 800; font-display: swap; }
+  @font-face { font-family: "IBM Plex Mono"; src: url("fonts/plexmono-400.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+  @font-face { font-family: "IBM Plex Mono"; src: url("fonts/plexmono-500.woff2") format("woff2"); font-weight: 500; font-display: swap; }
   :root {
     --bg: #fbfcfd;
     --ink: #0d141c;
@@ -30,7 +38,8 @@
     --panel-muted: #8fa3b3;
     --panel-line: #25323e;
     --panel-row: #131d27;
-    --mono: ui-monospace, "SF Mono", "Cascadia Mono", "Roboto Mono", Menlo, Consolas, monospace;
+    --display: "Bricolage Grotesque", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    --mono: "IBM Plex Mono", ui-monospace, "SF Mono", "Cascadia Mono", "Roboto Mono", Menlo, Consolas, monospace;
     --max: 1080px;
   }
   @media (prefers-color-scheme: dark) {
@@ -62,7 +71,7 @@
   /* Header */
   header.site { position: sticky; top: 0; z-index: 10; background: color-mix(in srgb, var(--bg) 90%, transparent); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
   header.site .wrap { display: flex; align-items: center; justify-content: space-between; height: 58px; gap: 16px; }
-  .brand { font-weight: 700; letter-spacing: -0.01em; text-decoration: none; white-space: nowrap; }
+  .brand { font-family: var(--display); font-size: 18px; font-weight: 700; letter-spacing: -0.01em; text-decoration: none; white-space: nowrap; }
   nav { display: flex; gap: 24px; overflow-x: auto; }
   nav a { color: var(--muted); text-decoration: none; font-size: 15px; white-space: nowrap; }
   nav a:hover { color: var(--ink); }
@@ -79,7 +88,7 @@
   }
   .hero .wrap { position: relative; display: grid; grid-template-columns: 1.55fr 1fr; gap: 48px; align-items: center; padding-top: 84px; padding-bottom: 84px; }
   .eyebrow { color: var(--accent); margin: 0 0 20px; font-weight: 600; }
-  h1 { font-size: clamp(36px, 5.4vw, 60px); line-height: 1.04; letter-spacing: -0.03em; margin: 0 0 24px; text-wrap: balance; }
+  h1 { font-family: var(--display); font-weight: 700; font-size: clamp(38px, 5.8vw, 66px); line-height: 1.02; letter-spacing: -0.035em; margin: 0 0 24px; text-wrap: balance; }
   .lead { font-size: 19px; color: var(--muted); max-width: 33em; margin: 0 0 32px; }
   .actions { display: flex; flex-wrap: wrap; gap: 12px; }
   .btn { display: inline-block; padding: 12px 22px; border-radius: 999px; font-weight: 600; font-size: 16px; text-decoration: none; border: 1.5px solid var(--ink); }
@@ -92,11 +101,11 @@
   section { padding: 88px 0; border-top: 1px solid var(--line); }
   .sec-head { display: grid; grid-template-columns: 1fr; gap: 10px; margin-bottom: 40px; max-width: 40em; }
   .sec-head .mono { color: var(--faint); }
-  h2 { font-size: clamp(26px, 3.4vw, 38px); line-height: 1.12; letter-spacing: -0.025em; margin: 0; text-wrap: balance; }
+  h2 { font-family: var(--display); font-weight: 700; font-size: clamp(28px, 3.6vw, 42px); line-height: 1.08; letter-spacing: -0.03em; margin: 0; text-wrap: balance; }
   .sec-head p { color: var(--muted); margin: 6px 0 0; }
 
   /* Results: one statement, no tiles */
-  .claim { font-size: clamp(26px, 4.1vw, 46px); line-height: 1.22; letter-spacing: -0.025em; font-weight: 650; margin: 0; max-width: 21em; text-wrap: pretty; }
+  .claim { font-family: var(--display); font-size: clamp(28px, 4.3vw, 50px); line-height: 1.16; letter-spacing: -0.03em; font-weight: 600; margin: 0; max-width: 21em; text-wrap: pretty; }
   .claim mark { background: linear-gradient(transparent 58%, var(--mark) 0); color: inherit; padding: 0 .08em; white-space: nowrap; }
   .claim-note { margin: 28px 0 0; color: var(--faint); }
 
@@ -111,14 +120,20 @@
   .layer .what { font-size: 16.5px; line-height: 1.5; }
   .layer .what b { font-weight: 650; }
   .layer .what small { display: block; color: var(--panel-muted); font-size: 14.5px; margin-top: 3px; }
+  .layer:not(.edge) { position: relative; overflow: hidden; }
+  .layer:not(.edge)::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 3px; background: linear-gradient(to top, transparent, var(--sky), transparent) no-repeat 0 220% / 100% 70%; animation: rise 4s linear infinite; }
+  .layer.l4::before { animation-delay: 0s; } .layer.l3::before { animation-delay: .7s; } .layer.l2::before { animation-delay: 1.4s; } .layer.l1::before { animation-delay: 2.1s; }
+  @keyframes rise { 0% { background-position: 0 220%; } 45%, 100% { background-position: 0 -120%; } }
+  .js .reveal { opacity: 0; transform: translateY(14px); transition: opacity .6s ease, transform .6s ease; }
+  .js .reveal.in { opacity: 1; transform: none; }
   .flow { grid-column: 2; text-align: center; color: var(--panel-muted); font-family: var(--mono); font-size: 12px; line-height: 1; padding: 2px 0; }
 
   /* Ledger: path, not a résumé */
   .ledger { border-top: 2px solid var(--ink); }
   .row { display: grid; grid-template-columns: 132px 250px 1fr; gap: 28px; padding: 26px 0; border-bottom: 1px solid var(--line); align-items: baseline; }
   .row .yrs { font-family: var(--mono); font-size: 13.5px; color: var(--faint); white-space: nowrap; }
-  .row .who { font-weight: 700; font-size: 19px; letter-spacing: -0.01em; line-height: 1.3; }
-  .row .who span { display: block; font-weight: 500; font-size: 15.5px; color: var(--muted); letter-spacing: 0; margin-top: 2px; }
+  .row .who { font-family: var(--display); font-weight: 700; font-size: 20px; letter-spacing: -0.01em; line-height: 1.3; }
+  .row .who span { font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; display: block; font-weight: 500; font-size: 15.5px; color: var(--muted); letter-spacing: 0; margin-top: 2px; }
   .row p { margin: 0; color: var(--muted); }
   .row.now .who, .row.now p { color: var(--ink); }
   .row.now .yrs { color: var(--accent); }
@@ -137,7 +152,7 @@
   /* Also */
   .also { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; }
   .also h3 { font-family: var(--mono); font-weight: 400; font-size: 13px; letter-spacing: .12em; text-transform: uppercase; color: var(--faint); margin: 0 0 16px; }
-  .also .big-link { font-size: clamp(22px, 2.6vw, 28px); font-weight: 650; letter-spacing: -0.02em; line-height: 1.25; display: inline-block; margin-bottom: 12px; }
+  .also .big-link { font-family: var(--display); font-size: clamp(22px, 2.6vw, 28px); font-weight: 650; letter-spacing: -0.02em; line-height: 1.25; display: inline-block; margin-bottom: 12px; }
   .also p { color: var(--muted); margin: 0; }
   .wins { list-style: none; margin: 0; padding: 0; }
   .wins li { display: grid; grid-template-columns: auto 1fr; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--line); align-items: baseline; }
@@ -147,7 +162,7 @@
   .wins span.d { color: var(--muted); font-size: 15.5px; }
 
   /* Contact */
-  .contact .big { font-size: clamp(28px, 4.2vw, 46px); letter-spacing: -0.03em; line-height: 1.12; margin: 0 0 30px; max-width: 16em; font-weight: 700; text-wrap: balance; }
+  .contact .big { font-family: var(--display); font-size: clamp(30px, 4.6vw, 54px); letter-spacing: -0.03em; line-height: 1.12; margin: 0 0 30px; max-width: 16em; font-weight: 700; text-wrap: balance; }
   footer { padding: 26px 0 44px; color: var(--faint); border-top: 1px solid var(--line); }
 
   @media (max-width: 880px) {
@@ -167,7 +182,7 @@
     nav { gap: 18px; }
   }
   @media (max-width: 480px) { .brand { display: none; } .wrap { padding: 0 20px; } }
-  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn:hover { transform: none; } }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn:hover { transform: none; } .layer::before { animation: none !important; display: none; } .js .reveal { opacity: 1; transform: none; transition: none; } }
 </style>
 </head>
 <body>
@@ -204,7 +219,7 @@
 
   <section aria-label="Results">
     <div class="wrap">
-      <p class="claim">Dealers on the platform turn inventory <mark>25–35% faster</mark>. The pricing models sit behind more than <mark>$500M</mark> of their stock, and they are live for <mark>thousands of dealerships</mark> every day.</p>
+      <p class="claim reveal">Dealers on the platform turn inventory <mark>25–35% faster</mark>. The pricing models sit behind more than <mark>$500M</mark> of their stock, and they are live for <mark>thousands of dealerships</mark> every day.</p>
       <p class="claim-note mono">VINCUE platform, 2025 to present</p>
     </div>
   </section>
@@ -216,25 +231,25 @@
         <p>Most ML work stops at the model. Mine runs through every layer below.</p>
       </div>
 
-      <div class="system" role="img" aria-label="Diagram of the system: market data flows into a platform, then models, then products, which dealers use. Anil owns data, platform, models and products.">
+      <div class="system reveal" role="img" aria-label="Diagram of the system: market data flows into a platform, then models, then products, which dealers use. Anil owns data, platform, models and products.">
         <div class="layer edge">
           <div class="name">Dealers</div>
           <div class="what">Thousands of dealerships across North America, pricing and stocking their lots.</div>
         </div>
         <div class="bracket"><span>Owned end to end</span></div>
-        <div class="layer">
+        <div class="layer l1">
           <div class="name">Products</div>
           <div class="what"><b>PROTOS, Signal AI</b> and the pricing and inventory tools inside VINCUE.<small>Dashboards, web apps and agent workflows, taken from first model to release.</small></div>
         </div>
-        <div class="layer">
+        <div class="layer l2">
           <div class="name">Models</div>
           <div class="what"><b>Pricing, valuation, demand forecasting.</b><small>Real-time inference against a used-car market that reprices itself every day.</small></div>
         </div>
-        <div class="layer">
+        <div class="layer l3">
           <div class="name">Platform</div>
           <div class="what"><b>One training and deployment system on AWS, GCP and Azure.</b><small>No manual release work. Monitoring catches drift before a dealer does.</small></div>
         </div>
-        <div class="layer">
+        <div class="layer l4">
           <div class="name">Data</div>
           <div class="what"><b>Market, competitor and economic signals.</b><small>Orchestrated pipelines feeding training and live features.</small></div>
         </div>
@@ -249,7 +264,7 @@
         <p>Ten years across software engineering, analytics and data science means I build the whole thing, and I still write the code.</p>
       </div>
 
-      <div class="matrix">
+      <div class="matrix reveal">
         <div class="m-row lead-row">
           <h3>Generative AI and agents<small>what I'm building now</small></h3>
           <ul><li>LLM agents</li><li>MCP servers</li><li>RAG</li><li>Vector search</li><li>Graph RAG</li><li>Voice agents</li><li>Prompt engineering</li><li>Fine-tuning</li><li>OpenAI</li><li>Claude</li><li>LangChain</li></ul>
@@ -292,7 +307,7 @@
         <h2 id="path-h">Developer, then analyst, then the person who owns the models.</h2>
       </div>
 
-      <div class="ledger">
+      <div class="ledger reveal">
         <div class="row now">
           <div class="yrs">2025 — now</div>
           <div class="who">VINCUE<span>Principal AI &amp; ML Engineer</span></div>
@@ -330,7 +345,7 @@
 
   <section id="also" aria-label="Writing and hackathons">
     <div class="wrap">
-      <div class="also">
+      <div class="also reveal">
         <div>
           <h3>Writing</h3>
           <a class="big-link" href="https://www.linkedin.com/pulse/ai-expertise-guilt-progress-anil-kumar-kochera-1aeoc" rel="noopener">AI, Expertise, and the Guilt of Progress</a>
@@ -349,7 +364,7 @@
 
   <section id="contact" class="contact" aria-labelledby="contact-h">
     <div class="wrap">
-      <p class="big" id="contact-h">If your ML has to earn its keep in production, let's talk.</p>
+      <p class="big reveal" id="contact-h">If your ML has to earn its keep in production, let's talk.</p>
       <div class="actions">
         <a class="btn primary" href="mailto:anilkumarkochera@gmail.com">anilkumarkochera@gmail.com</a>
         <a class="btn" href="https://www.linkedin.com/in/anil-kumar-kochera" rel="me noopener">LinkedIn</a>
@@ -363,5 +378,12 @@
   <div class="wrap mono">© 2026 Anil Kumar Kochera · Kansas City, Missouri</div>
 </footer>
 
+<script>
+  if ('IntersectionObserver' in window) {
+  document.documentElement.classList.add('js');
+  var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }); }, { rootMargin: '0px 0px -8% 0px' });
+  document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
+  }
+</script>
 </body>
 </html>
