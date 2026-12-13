@@ -213,8 +213,8 @@ function Results() {
     <section className="results" aria-label="Results">
       <div className="wrap">
         <Reveal className="glass claim-card">
-          <p className="claim">I lead <strong>every production model</strong> at VINCUE, on <strong>one platform across three clouds</strong>. Two AI products shipped to dealers in <strong>2026</strong>.</p>
-          <p className="claim-note">My own description of my role. Not an official company statement.</p>
+          <p className="claim">I lead <strong>every production model</strong> at VINCUE, on <strong>one platform across three clouds</strong>. The pricing models cover roughly <strong>$200M</strong> of dealer inventory today and are built to reach <strong>$500M</strong>.</p>
+          <p className="claim-note">Approximate figures and my own description of my role. Not official company statements.</p>
         </Reveal>
       </div>
     </section>
