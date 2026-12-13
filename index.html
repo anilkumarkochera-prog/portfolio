@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anil Kumar Kochera | Principal AI &amp; ML Engineer</title>
+<meta name="description" content="Anil Kumar Kochera is the principal AI and ML engineer at VINCUE, leading the pricing, valuation and demand models that thousands of car dealerships across North America run on.">
+<meta property="og:title" content="Anil Kumar Kochera | Principal AI &amp; ML Engineer">
+<meta property="og:description" content="Production ML for automotive pricing and inventory. Models, platform and products, end to end.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://anilkumarkochera-prog.github.io/portfolio/">
+<meta property="og:image" content="https://anilkumarkochera-prog.github.io/portfolio/anil.webp">
+<meta name="theme-color" content="#9ee0f0">
+<link rel="canonical" href="https://anilkumarkochera-prog.github.io/portfolio/">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Anil Kumar Kochera","jobTitle":"Principal AI & ML Engineer","worksFor":{"@type":"Organization","name":"VINCUE"},"url":"https://anilkumarkochera-prog.github.io/portfolio/","email":"mailto:anilkumarkochera@gmail.com","sameAs":["https://www.linkedin.com/in/anil-kumar-kochera"],"alumniOf":"University of Missouri-Kansas City","address":{"@type":"PostalAddress","addressLocality":"Kansas City","addressRegion":"MO"}}
+</script>
+<style>
+  :root {
+    --bg: #fbfcfd;
+    --surface: #ffffff;
+    --ink: #0e1620;
+    --muted: #55626f;
+    --line: #e2e8ee;
+    --sky: #9ee0f0;
+    --sky-soft: #e6f7fb;
+    --accent: #0a6f8c;
+    --radius: 14px;
+    --max: 1040px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0c1218;
+      --surface: #121a22;
+      --ink: #eef3f7;
+      --muted: #9aa8b5;
+      --line: #22303c;
+      --sky: #9ee0f0;
+      --sky-soft: #12303a;
+      --accent: #8fdcee;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 17px/1.65 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--accent); text-underline-offset: 3px; }
+  a:focus-visible, .btn:focus-visible { outline: 3px solid var(--sky); outline-offset: 3px; border-radius: 6px; }
+  .wrap { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
+
+  /* Header */
+  header.site {
+    position: sticky; top: 0; z-index: 10;
+    background: color-mix(in srgb, var(--bg) 88%, transparent);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--line);
+  }
+  header.site .wrap { display: flex; align-items: center; justify-content: space-between; height: 60px; gap: 16px; }
+  .brand { font-weight: 700; letter-spacing: -0.01em; color: var(--ink); text-decoration: none; white-space: nowrap; }
+  nav { display: flex; gap: 22px; overflow-x: auto; }
+  nav a { color: var(--muted); text-decoration: none; font-size: 15px; white-space: nowrap; }
+  nav a:hover { color: var(--ink); }
+
+  /* Hero */
+  .hero { position: relative; overflow: hidden; border-bottom: 1px solid var(--line); }
+  .hero::before {
+    content: ""; position: absolute; inset: 0 0 auto auto; width: 46%; height: 100%;
+    background:
+      conic-gradient(var(--sky) 25%, transparent 0 50%, var(--sky) 0 75%, transparent 0) 0 0 / 44px 44px;
+    opacity: .38;
+    -webkit-mask-image: linear-gradient(105deg, transparent 18%, #000 85%);
+            mask-image: linear-gradient(105deg, transparent 18%, #000 85%);
+    pointer-events: none;
+  }
+  .hero .wrap { position: relative; display: grid; grid-template-columns: 1.5fr 1fr; gap: 48px; align-items: center; padding-top: 76px; padding-bottom: 76px; }
+  .eyebrow { font-size: 14px; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); font-weight: 600; margin: 0 0 18px; }
+  h1 { font-size: clamp(34px, 5.2vw, 56px); line-height: 1.08; letter-spacing: -0.025em; margin: 0 0 22px; text-wrap: balance; }
+  .lead { font-size: 19px; color: var(--muted); max-width: 34em; margin: 0 0 30px; }
+  .actions { display: flex; flex-wrap: wrap; gap: 12px; }
+  .btn {
+    display: inline-block; padding: 12px 20px; border-radius: 999px; font-weight: 600; font-size: 16px;
+    text-decoration: none; border: 1.5px solid var(--ink); color: var(--ink);
+  }
+  .btn.primary { background: var(--ink); color: var(--bg); }
+  .btn:hover { transform: translateY(-1px); }
+  .portrait { justify-self: end; width: min(300px, 100%); aspect-ratio: 1; border-radius: 50%; overflow: hidden; border: 6px solid var(--surface); box-shadow: 0 18px 40px -18px rgba(10, 60, 80, .45); background: var(--sky); }
+  .portrait img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 12%; display: block; }
+
+  /* Sections */
+  section { padding: 72px 0; border-bottom: 1px solid var(--line); }
+  h2 { font-size: 14px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin: 0 0 30px; font-weight: 600; }
+  h3 { font-size: 20px; letter-spacing: -0.01em; margin: 0 0 8px; }
+  p { margin: 0 0 14px; }
+
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); overflow: hidden; }
+  .stat { padding: 26px 24px; border-right: 1px solid var(--line); }
+  .stat:last-child { border-right: 0; }
+  .stat b { display: block; font-size: 34px; letter-spacing: -0.02em; line-height: 1.1; margin-bottom: 8px; }
+  .stat span { color: var(--muted); font-size: 15px; line-height: 1.45; display: block; }
+
+  .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 26px; }
+  .card .num { display: inline-block; font-size: 13px; font-weight: 700; color: var(--accent); background: var(--sky-soft); border-radius: 999px; padding: 3px 11px; margin-bottom: 16px; }
+  .card p { color: var(--muted); margin: 0; font-size: 16px; }
+
+  .role { display: grid; grid-template-columns: 210px 1fr; gap: 32px; padding: 30px 0; border-top: 1px solid var(--line); }
+  .role:first-of-type { border-top: 0; padding-top: 0; }
+  .role:last-of-type { padding-bottom: 0; }
+  .when { color: var(--muted); font-size: 15px; padding-top: 3px; }
+  .when strong { display: block; color: var(--ink); font-size: 16px; }
+  .role h3 { margin-bottom: 2px; }
+  .role .summary { color: var(--muted); margin: 8px 0 12px; }
+  .role ul { margin: 0; padding-left: 20px; }
+  .role li { margin-bottom: 7px; }
+  .role li::marker { color: var(--accent); }
+
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  .item { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px 26px; }
+  .item .tag { font-size: 13px; color: var(--accent); font-weight: 600; letter-spacing: .04em; text-transform: uppercase; }
+  .item h3 { margin: 6px 0 6px; font-size: 18px; }
+  .item p { color: var(--muted); margin: 0; font-size: 16px; }
+
+  .stack { display: grid; grid-template-columns: repeat(2, 1fr); gap: 26px 48px; }
+  .stack h3 { font-size: 16px; margin-bottom: 10px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; margin: 0; padding: 0; }
+  .chips li { font-size: 14.5px; padding: 5px 12px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); }
+
+  .contact { text-align: left; border-bottom: 0; }
+  .contact h2 { margin-bottom: 16px; }
+  .contact .big { font-size: clamp(26px, 3.6vw, 38px); letter-spacing: -0.02em; line-height: 1.2; margin: 0 0 26px; max-width: 20em; font-weight: 700; text-wrap: balance; }
+  footer { padding: 28px 0 44px; color: var(--muted); font-size: 14px; }
+
+  @media (max-width: 860px) {
+    .hero .wrap { grid-template-columns: 1fr; padding-top: 48px; padding-bottom: 52px; gap: 32px; }
+    .portrait { justify-self: start; width: 150px; order: -1; border-width: 4px; }
+    .hero::before { width: 100%; opacity: .22; }
+    .stats { grid-template-columns: 1fr 1fr; }
+    .stat:nth-child(2) { border-right: 0; }
+    .stat:nth-child(-n+2) { border-bottom: 1px solid var(--line); }
+    .cards, .two, .stack { grid-template-columns: 1fr; }
+    .role { grid-template-columns: 1fr; gap: 10px; }
+    section { padding: 52px 0; }
+    nav { gap: 16px; }
+  }
+  @media (max-width: 460px) {
+    .brand { display: none; }
+    .stat b { font-size: 28px; }
+  }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn:hover { transform: none; } }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="#top">Anil Kumar Kochera</a>
+    <nav aria-label="Sections">
+      <a href="#work">Work</a>
+      <a href="#experience">Experience</a>
+      <a href="#recognition">Recognition</a>
+      <a href="#stack">Stack</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">Principal AI &amp; ML Engineer · VINCUE · Kansas City</p>
+        <h1>Production ML for automotive pricing and inventory.</h1>
+        <p class="lead">I lead how every model at VINCUE is designed, trained, deployed and watched. Thousands of dealerships across North America price and stock their lots on what we ship.</p>
+        <div class="actions">
+          <a class="btn primary" href="mailto:anilkumarkochera@gmail.com">Email me</a>
+          <a class="btn" href="https://www.linkedin.com/in/anil-kumar-kochera" rel="me noopener">LinkedIn</a>
+        </div>
+      </div>
+      <div class="portrait"><img src="anil.webp" alt="Portrait of Anil Kumar Kochera" width="786" height="740"></div>
+    </div>
+  </div>
+
+  <section aria-labelledby="results-h">
+    <div class="wrap">
+      <h2 id="results-h">Results</h2>
+      <div class="stats">
+        <div class="stat"><b>25–35%</b><span>faster inventory turn for dealers on the platform</span></div>
+        <div class="stat"><b>$500M+</b><span>of dealer inventory behind our pricing models</span></div>
+        <div class="stat"><b>Thousands</b><span>of dealerships across North America served</span></div>
+        <div class="stat"><b>10 years</b><span>across software engineering, analytics and data science</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="work" aria-labelledby="work-h">
+    <div class="wrap">
+      <h2 id="work-h">What I own</h2>
+      <div class="cards">
+        <div class="card">
+          <span class="num">01</span>
+          <h3>Models</h3>
+          <p>Pricing, valuation and demand forecasting, running in real time against a used-car market that reprices itself every day.</p>
+        </div>
+        <div class="card">
+          <span class="num">02</span>
+          <h3>Platform</h3>
+          <p>One training and deployment system across AWS, GCP and Azure. A model reaches production with no manual release work, and we catch drift before a dealer does.</p>
+        </div>
+        <div class="card">
+          <span class="num">03</span>
+          <h3>Products</h3>
+          <p>The AI our dealers use directly, PROTOS and Signal AI among them, taken from first model to release.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience" aria-labelledby="exp-h">
+    <div class="wrap">
+      <h2 id="exp-h">Experience</h2>
+
+      <div class="role">
+        <div class="when"><strong>VINCUE</strong>Apr 2025 to present<br>Kansas City, MO</div>
+        <div>
+          <h3>Principal AI &amp; ML Engineer</h3>
+          <p class="summary">I lead development, training and deployment of every ML model and own the AI platform they run on.</p>
+          <ul>
+            <li>Built the training and deployment platform across AWS, GCP and Azure. Models reach production automatically and serve predictions around the clock.</li>
+            <li>Built the pricing models that read market, competitor and economic data in real time. They now sit behind more than $500M of dealer inventory.</li>
+            <li>Led the build of PROTOS and Signal AI, the AI products dealers use directly.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="role">
+        <div class="when"><strong>Magnolia River</strong>Jul 2023 to Apr 2025</div>
+        <div>
+          <h3>GIS &amp; Data Scientist</h3>
+          <p class="summary">Led analytics and business intelligence delivery for a GIS and engineering services firm.</p>
+          <ul>
+            <li>Designed and delivered interactive Power BI dashboards integrating GIS and operational data, giving leadership a single view of project performance.</li>
+            <li>Delivered client-facing dashboards that leadership used in customer demonstrations and business development.</li>
+            <li>Automated recurring reporting workflows, replacing manual data preparation with repeatable pipelines.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="role">
+        <div class="when"><strong>INTEGRI-TEK</strong>Sep 2022 to May 2023<br>Kansas City, MO</div>
+        <div>
+          <h3>Data Scientist</h3>
+          <p class="summary">Delivered end-to-end analytics while completing a master's in computer science.</p>
+          <ul>
+            <li>Designed and built Power BI dashboards that turned raw operational data into decision-ready reporting for management.</li>
+            <li>Produced client-ready dashboards that management used in customer demonstrations.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="role">
+        <div class="when"><strong>University of Missouri-Kansas City</strong>2021 to 2023</div>
+        <div>
+          <h3>Graduate Assistant and Lead International Student Ambassador</h3>
+          <p class="summary">Analyzed student advising data in Python, R and Tableau for Roo Advising, and led the student ambassador team for International Student Affairs.</p>
+        </div>
+      </div>
+
+      <div class="role">
+        <div class="when"><strong>Tata Consultancy Services</strong>Aug 2016 to Aug 2021<br>Hyderabad, India</div>
+        <div>
+          <h3>Software Engineer</h3>
+          <p class="summary">Five years on enterprise client engagements across networking, telecom and banking.</p>
+          <ul>
+            <li><strong>Cisco:</strong> Python applications and data pipelines on Docker, Snowflake, Informatica and MySQL.</li>
+            <li><strong>Ericsson:</strong> Python test automation frameworks integrated with Jenkins, Docker and Kubernetes.</li>
+            <li><strong>Citi Union Bank:</strong> front-end features and business logic for real-time banking transactions.</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="recognition" aria-labelledby="rec-h">
+    <div class="wrap">
+      <h2 id="rec-h">Recognition and writing</h2>
+      <div class="two">
+        <div class="item">
+          <span class="tag">Hackathon · 1st place</span>
+          <h3>Hack-A-Roo, Fall 2022</h3>
+          <p>Team Synopsis. First place in the Computer Science and IT track at UMKC's hackathon.</p>
+        </div>
+        <div class="item">
+          <span class="tag">Hackathon · 1st place</span>
+          <h3>Hack-A-Roo, Spring 2022</h3>
+          <p>Team Eye-Conic Surveillance. A computer vision surveillance system with real-time detection.</p>
+        </div>
+        <div class="item">
+          <span class="tag">Article</span>
+          <h3><a href="https://www.linkedin.com/pulse/ai-expertise-guilt-progress-anil-kumar-kochera-1aeoc" rel="noopener">AI, Expertise, and the Guilt of Progress</a></h3>
+          <p>On the guilt of reaching for AI for simple work, and what expertise means once you do.</p>
+        </div>
+        <div class="item">
+          <span class="tag">Education</span>
+          <h3>M.S. Computer Science, UMKC</h3>
+          <p>2021 to 2023. B.Tech in Computer Science and Engineering, BV Raju Institute of Technology, 2016.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="stack" aria-labelledby="stack-h">
+    <div class="wrap">
+      <h2 id="stack-h">Stack</h2>
+      <div class="stack">
+        <div>
+          <h3>Machine learning</h3>
+          <ul class="chips"><li>Pricing and valuation models</li><li>Demand forecasting</li><li>Real-time inference</li><li>Drift monitoring</li><li>LLM agents</li><li>MCP servers</li></ul>
+        </div>
+        <div>
+          <h3>Platform and MLOps</h3>
+          <ul class="chips"><li>AWS</li><li>GCP</li><li>Azure</li><li>Docker</li><li>Kubernetes</li><li>CI/CD</li><li>Jenkins</li></ul>
+        </div>
+        <div>
+          <h3>Languages and frameworks</h3>
+          <ul class="chips"><li>Python</li><li>SQL</li><li>R</li><li>JavaScript</li><li>React</li><li>Django</li><li>Flask</li></ul>
+        </div>
+        <div>
+          <h3>Data and BI</h3>
+          <ul class="chips"><li>Snowflake</li><li>PostgreSQL</li><li>MySQL</li><li>Power BI</li><li>Tableau</li><li>ArcGIS</li></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact" aria-labelledby="contact-h">
+    <div class="wrap">
+      <h2 id="contact-h">Contact</h2>
+      <p class="big">If your ML has to earn its keep in production, let's talk.</p>
+      <div class="actions">
+        <a class="btn primary" href="mailto:anilkumarkochera@gmail.com">anilkumarkochera@gmail.com</a>
+        <a class="btn" href="https://www.linkedin.com/in/anil-kumar-kochera" rel="me noopener">LinkedIn</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Anil Kumar Kochera · Kansas City, Missouri</div>
+</footer>
+
+</body>
+</html>
