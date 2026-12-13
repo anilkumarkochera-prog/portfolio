@@ -93,7 +93,6 @@ export const PATH = [
   { yrs: '2022 — 2023', who: 'INTEGRI-TEK', role: 'Data Scientist', text: "End-to-end analytics while finishing my master's. Raw operational data in, decision-ready dashboards out, used by management in front of clients." },
   { yrs: '2021 — 2023', who: 'University of Missouri-Kansas City', role: 'M.S. Computer Science', text: 'Graduate assistant analysing advising data in Python, R and Tableau. Lead ambassador for international students. Two hackathon wins.' },
   { yrs: '2016 — 2021', who: 'Tata Consultancy Services', role: 'Software Engineer', text: 'Five years of client engineering across networking, telecom and banking: Python applications and data pipelines, test automation, and transaction front ends.' },
-  { yrs: '2012 — 2016', who: 'BV Raju Institute of Technology', role: 'B.Tech, Computer Science and Engineering', text: '' },
 ];
 
 export const LEGAL = [
