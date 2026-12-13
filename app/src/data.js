@@ -88,7 +88,7 @@ export const STACK = [
 ];
 
 export const PATH = [
-  { yrs: '2025 — NOW', now: true, who: 'VINCUE', role: 'Principal AI & ML Engineer', text: 'I lead every ML model from design to deployment and run the AI platform under them. Built the pricing models behind $500M+ of dealer inventory, and led PROTOS and Signal AI to release.' },
+  { yrs: '2025 — NOW', now: true, who: 'VINCUE', role: 'Principal AI & ML Engineer', text: 'I lead every ML model from design to deployment and run the AI platform under them. Built the real-time pricing and valuation models, and led PROTOS and Signal AI to release in 2026.' },
   { yrs: '2023 — 2025', who: 'Magnolia River', role: 'GIS & Data Scientist', text: 'Ran analytics and BI delivery for a GIS and engineering services firm. Power BI on GIS and operational data, taken all the way to client demonstrations.' },
   { yrs: '2022 — 2023', who: 'INTEGRI-TEK', role: 'Data Scientist', text: "End-to-end analytics while finishing my master's. Raw operational data in, decision-ready dashboards out, used by management in front of clients." },
   { yrs: '2021 — 2023', who: 'University of Missouri-Kansas City', role: 'M.S. Computer Science', text: 'Graduate assistant analysing advising data in Python, R and Tableau. Lead ambassador for international students. Two hackathon wins.' },
